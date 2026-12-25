@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "bulkmine",
+  "version": "${version}",
+  "name": "BulkMine",
+  "description": "キーを押しながら掘ると一括破壊。追加の空腹なし、耐久は1回分だけ。",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.bulkmine.BulkMine"
+    ],
+    "client": [
+      "com.example.bulkmine.client.BulkMineClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    {
+      "config": "bulkmine.client.mixins.json",
+      "environment": "client"
+    }
+  ]
+}

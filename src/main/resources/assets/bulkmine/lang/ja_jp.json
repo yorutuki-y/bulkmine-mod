@@ -1,0 +1,15 @@
+{
+  "category.bulkmine": "一括破壊",
+  "key.bulkmine.activate": "一括破壊(押しながら掘る)",
+  "bulkmine.message.shape": "形: %s",
+  "bulkmine.shape.vein": "つながったブロック",
+  "bulkmine.shape.area": "範囲",
+  "bulkmine.shape.stairs_down": "階段掘り(下り)",
+  "bulkmine.shape.stairs_up": "階段掘り(上り)",
+  "bulkmine.shape.tunnel": "トンネル(1×2)",
+  "item.bulkmine.range_tool": "範囲設定ツール",
+  "bulkmine.screen.title": "破壊する範囲",
+  "bulkmine.screen.width": "幅",
+  "bulkmine.screen.height": "高さ",
+  "bulkmine.screen.depth": "奥行き"
+}

@@ -1,0 +1,15 @@
+{
+  "category.bulkmine": "BulkMine",
+  "key.bulkmine.activate": "Bulk mine (hold)",
+  "bulkmine.message.shape": "Shape: %s",
+  "bulkmine.shape.vein": "Connected blocks",
+  "bulkmine.shape.area": "Area",
+  "bulkmine.shape.stairs_down": "Stairs down",
+  "bulkmine.shape.stairs_up": "Stairs up",
+  "bulkmine.shape.tunnel": "Tunnel 1x2",
+  "item.bulkmine.range_tool": "Range Tool",
+  "bulkmine.screen.title": "Mining area",
+  "bulkmine.screen.width": "Width",
+  "bulkmine.screen.height": "Height",
+  "bulkmine.screen.depth": "Depth"
+}
